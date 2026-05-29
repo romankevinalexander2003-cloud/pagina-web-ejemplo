@@ -1,0 +1,45 @@
+h1 {
+    color: #8b0e2a;
+    text-align: center;
+}
+
+/* Centrar todos los videos */
+.video,
+.playlist {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Estilo del primer video */
+.video iframe {
+    width: 560px;
+    height: 315px;
+}
+
+/* Playlist más pequeña */
+.playlist iframe {
+    width: 360px;
+    height: 215px;
+}
+
+div {
+    background-color: bisque;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.product.presentation {
+    background-color: #8b0e2a;
+    color: white;
+}
+.spotify {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.spotify iframe {
+    width: 360px;   /* puedes cambiarlo */
+    height: 352px;
+}
